@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "CkgODApf2SHhL3hcjerCMge/37I0iqkj6VkK7bSpgDY=",
+  "Source": "LineMonitorDemo.Api",
+  "BasePath": "_content/LineMonitorDemo.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

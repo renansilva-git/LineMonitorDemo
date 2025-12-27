@@ -1,0 +1,207 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Projetos\\LineMonitorDemoAPI\\LineMonitorDemo.Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EBA9B21B-CC01-478D-8C8D-FD24D83D3E0E}|LineMonitorDemo.Api.csproj|c:\\projetos\\linemonitordemoapi\\linemonitordemo.api\\workers\\dashboardwatcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBA9B21B-CC01-478D-8C8D-FD24D83D3E0E}|LineMonitorDemo.Api.csproj|solutionrelative:workers\\dashboardwatcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBA9B21B-CC01-478D-8C8D-FD24D83D3E0E}|LineMonitorDemo.Api.csproj|c:\\projetos\\linemonitordemoapi\\linemonitordemo.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBA9B21B-CC01-478D-8C8D-FD24D83D3E0E}|LineMonitorDemo.Api.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBA9B21B-CC01-478D-8C8D-FD24D83D3E0E}|LineMonitorDemo.Api.csproj|c:\\projetos\\linemonitordemoapi\\linemonitordemo.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EBA9B21B-CC01-478D-8C8D-FD24D83D3E0E}|LineMonitorDemo.Api.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBA9B21B-CC01-478D-8C8D-FD24D83D3E0E}|LineMonitorDemo.Api.csproj|c:\\projetos\\linemonitordemoapi\\linemonitordemo.api\\hubs\\dashboardhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBA9B21B-CC01-478D-8C8D-FD24D83D3E0E}|LineMonitorDemo.Api.csproj|solutionrelative:hubs\\dashboardhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBA9B21B-CC01-478D-8C8D-FD24D83D3E0E}|LineMonitorDemo.Api.csproj|c:\\projetos\\linemonitordemoapi\\linemonitordemo.api\\data\\dashboardrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBA9B21B-CC01-478D-8C8D-FD24D83D3E0E}|LineMonitorDemo.Api.csproj|solutionrelative:data\\dashboardrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBA9B21B-CC01-478D-8C8D-FD24D83D3E0E}|LineMonitorDemo.Api.csproj|c:\\projetos\\linemonitordemoapi\\linemonitordemo.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EBA9B21B-CC01-478D-8C8D-FD24D83D3E0E}|LineMonitorDemo.Api.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBA9B21B-CC01-478D-8C8D-FD24D83D3E0E}|LineMonitorDemo.Api.csproj|c:\\projetos\\linemonitordemoapi\\linemonitordemo.api\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBA9B21B-CC01-478D-8C8D-FD24D83D3E0E}|LineMonitorDemo.Api.csproj|solutionrelative:controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBA9B21B-CC01-478D-8C8D-FD24D83D3E0E}|LineMonitorDemo.Api.csproj|c:\\projetos\\linemonitordemoapi\\linemonitordemo.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBA9B21B-CC01-478D-8C8D-FD24D83D3E0E}|LineMonitorDemo.Api.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBA9B21B-CC01-478D-8C8D-FD24D83D3E0E}|LineMonitorDemo.Api.csproj|c:\\projetos\\linemonitordemoapi\\linemonitordemo.api\\models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBA9B21B-CC01-478D-8C8D-FD24D83D3E0E}|LineMonitorDemo.Api.csproj|solutionrelative:models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBA9B21B-CC01-478D-8C8D-FD24D83D3E0E}|LineMonitorDemo.Api.csproj|c:\\projetos\\linemonitordemoapi\\linemonitordemo.api\\models\\tacto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBA9B21B-CC01-478D-8C8D-FD24D83D3E0E}|LineMonitorDemo.Api.csproj|solutionrelative:models\\tacto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBA9B21B-CC01-478D-8C8D-FD24D83D3E0E}|LineMonitorDemo.Api.csproj|c:\\projetos\\linemonitordemoapi\\linemonitordemo.api\\models\\dtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBA9B21B-CC01-478D-8C8D-FD24D83D3E0E}|LineMonitorDemo.Api.csproj|solutionrelative:models\\dtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Projetos\\LineMonitorDemoAPI\\LineMonitorDemo.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Projetos\\LineMonitorDemoAPI\\LineMonitorDemo.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-27T23:07:20.165Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Projetos\\LineMonitorDemoAPI\\LineMonitorDemo.Api\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Projetos\\LineMonitorDemoAPI\\LineMonitorDemo.Api\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T22:39:37.275Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Projetos\\LineMonitorDemoAPI\\LineMonitorDemo.Api\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Projetos\\LineMonitorDemoAPI\\LineMonitorDemo.Api\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T22:35:04.969Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Car.cs",
+              "DocumentMoniker": "C:\\Projetos\\LineMonitorDemoAPI\\LineMonitorDemo.Api\\Models\\Car.cs",
+              "RelativeDocumentMoniker": "Models\\Car.cs",
+              "ToolTip": "C:\\Projetos\\LineMonitorDemoAPI\\LineMonitorDemo.Api\\Models\\Car.cs",
+              "RelativeToolTip": "Models\\Car.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T22:32:07.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Tacto.cs",
+              "DocumentMoniker": "C:\\Projetos\\LineMonitorDemoAPI\\LineMonitorDemo.Api\\Models\\Tacto.cs",
+              "RelativeDocumentMoniker": "Models\\Tacto.cs",
+              "ToolTip": "C:\\Projetos\\LineMonitorDemoAPI\\LineMonitorDemo.Api\\Models\\Tacto.cs",
+              "RelativeToolTip": "Models\\Tacto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T22:32:01.284Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Projetos\\LineMonitorDemoAPI\\LineMonitorDemo.Api\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Projetos\\LineMonitorDemoAPI\\LineMonitorDemo.Api\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAowC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T22:27:33.226Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DashboardWatcher.cs",
+              "DocumentMoniker": "C:\\Projetos\\LineMonitorDemoAPI\\LineMonitorDemo.Api\\Workers\\DashboardWatcher.cs",
+              "RelativeDocumentMoniker": "Workers\\DashboardWatcher.cs",
+              "ToolTip": "C:\\Projetos\\LineMonitorDemoAPI\\LineMonitorDemo.Api\\Workers\\DashboardWatcher.cs",
+              "RelativeToolTip": "Workers\\DashboardWatcher.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAYwBIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T22:27:17.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DashboardRepository.cs",
+              "DocumentMoniker": "C:\\Projetos\\LineMonitorDemoAPI\\LineMonitorDemo.Api\\Data\\DashboardRepository.cs",
+              "RelativeDocumentMoniker": "Data\\DashboardRepository.cs",
+              "ToolTip": "C:\\Projetos\\LineMonitorDemoAPI\\LineMonitorDemo.Api\\Data\\DashboardRepository.cs",
+              "RelativeToolTip": "Data\\DashboardRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T22:26:32.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DashboardHub.cs",
+              "DocumentMoniker": "C:\\Projetos\\LineMonitorDemoAPI\\LineMonitorDemo.Api\\Hubs\\DashboardHub.cs",
+              "RelativeDocumentMoniker": "Hubs\\DashboardHub.cs",
+              "ToolTip": "C:\\Projetos\\LineMonitorDemoAPI\\LineMonitorDemo.Api\\Hubs\\DashboardHub.cs",
+              "RelativeToolTip": "Hubs\\DashboardHub.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T22:26:07.119Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Dtos.cs",
+              "DocumentMoniker": "C:\\Projetos\\LineMonitorDemoAPI\\LineMonitorDemo.Api\\Models\\Dtos.cs",
+              "RelativeDocumentMoniker": "Models\\Dtos.cs",
+              "ToolTip": "C:\\Projetos\\LineMonitorDemoAPI\\LineMonitorDemo.Api\\Models\\Dtos.cs",
+              "RelativeToolTip": "Models\\Dtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T22:25:32.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Projetos\\LineMonitorDemoAPI\\LineMonitorDemo.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Projetos\\LineMonitorDemoAPI\\LineMonitorDemo.Api\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-27T22:24:11.486Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
